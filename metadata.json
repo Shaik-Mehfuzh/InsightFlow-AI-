@@ -1,0 +1,6 @@
+{
+  "name": "InsightFlow AI",
+  "description": "Autonomous AI Business Analyst platform for dataset profiling, automated EDA, natural-language-to-SQL analytics, machine learning forecasting, churn prediction, and executive reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
